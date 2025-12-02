@@ -1,0 +1,64 @@
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        padding: 20px;
+    }
+
+    h1, h2, h3 {
+        color: #333;
+    }
+
+
+    #add-movie-form {
+        background: white;
+        padding: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        margin-bottom: 20px;
+        max-width: 400px;
+    }
+
+    /* Inputs and button */
+    input, button {
+        width: 100%;
+        padding: 10px;
+        margin: 6px 0;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        font-size: 14px;
+    }
+
+    button {
+        background: #4CAF50;
+        color: white;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #45a049;
+    }
+
+    /* Movie list */
+    #movie-list {
+        margin-top: 20px;
+    }
+
+    .movie-item {
+        background: white;
+        border: 1px solid #ccc;
+        padding: 12px;
+        border-radius: 4px;
+        margin-bottom: 10px;
+    }
+
+    .movie-item button {
+        margin-top: 5px;
+        background: #f44336;
+    }
+
+    .movie-item button:hover {
+        background: #d32f2f;
+    }
+
+

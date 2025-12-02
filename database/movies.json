@@ -1,0 +1,40 @@
+{
+  "movies": [
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "3",
+      "title": "Dune",
+      "genre": "Sci-Fi",
+      "year": 2021
+    },
+    {
+      "id": "8ca2",
+      "title": "Avatar",
+      "genre": "fun",
+      "year": 1999
+    },
+    {
+      "id": "c6af",
+      "title": "3 idiots",
+      "genre": "goat",
+      "year": 2006
+    },
+    {
+      "id": "1a42",
+      "title": "Forrest Gump",
+      "year": 1999,
+      "genre": "Fun"
+    },
+    {
+      "id": "4dc8",
+      "title": "vhjv",
+      "genre": "jbjk",
+      "year": 1222
+    }
+  ]
+}
